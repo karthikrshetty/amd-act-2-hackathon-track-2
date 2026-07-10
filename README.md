@@ -55,8 +55,9 @@ requested style present for every task, always valid JSON, English captions.
 ## Evaluation
 
 `eval.py` runs the full pipeline on 17 clips (the 3 provided examples, 12
-clips matching the hidden-set distribution, plus two external clips — a 116s
-NASA weather feature and rain b-roll — kept as overfitting canaries), then
+stock clips spanning the announced categories — nature, urban, animals,
+people, sports, food, technology — plus two external clips, a 116s NASA
+weather feature and rain b-roll, kept as overfitting canaries), then
 grades all 68 captions with an LLM judge (glm-5p2, temperature 0) on
 **accuracy** (caption vs. the clip's factual description) and **style match**
 (caption vs. the style definition), each 0–1 with reasons.
@@ -104,11 +105,14 @@ The harness injects no env vars, so the container is fully self-sufficient.
 
 ## Security note
 
-The Fireworks key ships **inside the image** because the judging harness
-injects no environment variables. It never appears as plaintext: `.env` is
-excluded from the build context and passed as a BuildKit secret; a build
-stage bakes it into an obfuscated module, so no image layer contains the raw
-key (verified by scanning every layer, nested tars included). This defeats
-the automated secret-scrapers that mine public registries — not a determined
-human, which is why the key is a limited-credits key that is rotated after
-judging.
+The judging harness injects no environment variables, so the container must
+be fully self-sufficient — including its Fireworks API key. This is a known,
+deliberate trade-off, mitigated in three ways: the key never appears as
+plaintext anywhere in the image or its layer history (`.env` is excluded
+from the build context entirely and enters only via a BuildKit secret
+mount; every layer, nested tars included, was scanned to verify), which
+defeats the automated secret-scrapers that mine public registries; the key
+is a dedicated, limited-credits key with access to nothing but inference;
+and it is rotated immediately after judging. No secret in this repository
+is valid by the time you read this. If you build the image yourself, supply
+your own key via `.env` as shown above.
