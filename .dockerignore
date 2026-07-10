@@ -1,0 +1,13 @@
+# The key never enters the build context; the keygen stage reads it via
+# --secret id=fwkey,src=.env (BuildKit secret mount, never stored in layers).
+.env
+
+# Non-runtime files
+.git
+.gitignore
+.claude
+tests/
+eval.py
+README.md
+Dockerfile
+.dockerignore

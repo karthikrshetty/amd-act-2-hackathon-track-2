@@ -1,0 +1,1061 @@
+{
+  "results": [
+    {
+      "task_id": "e1",
+      "category": "urban",
+      "n_frames": 6,
+      "description": "A static, elevated time-lapse captures a wide, multi-lane urban thoroughfare during what appears to be late afternoon, with warm golden sunlight bathing the scene and casting long shadows. The road stretches into the distance, flanked on both sides by rows of tall trees displaying vibrant yellow and golden autumn foliage. In the background, a dense cluster of high-rise apartment towers rises against a hazy, pale sky, with rolling hills or mountains faintly visible on the horizon. A prominent building featuring a cross, possibly a church, stands out among the structures in the mid-distance. The camera remains fixed throughout, employing a time-lapse technique that renders the moving vehicles as streaks of motion blur—cars, buses, and trucks in white, red, silver, and dark hues flow continuously in both directions along the divided roadway. Traffic density fluctuates across the sequence, with some moments showing heavier congestion and others lighter flow. Traffic signals, overhead street signs, and pedestrian crosswalks are visible at intersections. The overall color palette is dominated by warm yellows and golds from the foliage, contrasted with the gray asphalt, the muted tones of the buildings, and the bright streaks of vehicle lights. The mood is dynamic yet serene, capturing the rhythmic pulse of city life compressed into accelerated motion, with the autumnal setting lending a nostalgic, picturesque quality to the urban landscape.",
+      "captions": {
+        "formal": "A time-lapse captures a multi-lane urban thoroughfare flanked by autumn trees, with vehicles rendered as motion-blur streaks and high-rise apartment towers visible in the background against a hazy sky.",
+        "sarcastic": "An elevated time-lapse of a multi-lane thoroughfare captures what is essentially a few blurry lines moving past some yellow trees and a building with a cross on it.",
+        "humorous_tech": "The traffic on this multi-lane thoroughfare is rendering at about twelve frames per hour, and every vehicle is just a CSS blur filter the city forgot to remove.",
+        "humorous_non_tech": "Rush hour on this golden-tree-lined boulevard looks exactly like my motivation after 3 p.m. — technically still moving, but nobody's getting anywhere fast."
+      },
+      "timing": {
+        "frames": 3.8,
+        "describe": 4.2,
+        "caption": 21.1,
+        "total": 29.1
+      }
+    },
+    {
+      "task_id": "e2",
+      "category": "animals",
+      "n_frames": 6,
+      "description": "A small orange tabby kitten with white markings on its chest and paws is the central subject of this video, set in what appears to be a sun-dappled garden or wooded area. The kitten begins in a crouched, seated position among thin branches and green foliage, looking directly toward the camera with wide, alert eyes. As the video progresses, the kitten slowly and deliberately walks forward, emerging from behind a cluster of leafy branches and approaching the lens step by step. By the end, it has moved significantly closer, its face and front paws filling more of the frame while it maintains steady eye contact with the camera. The setting features a dirt or sandy ground scattered with fallen leaves and twigs, framed by dense green vegetation and slender tree trunks on either side, creating a natural tunnel-like enclosure. The camera remains static throughout, positioned at a low angle near ground level, giving an intimate, eye-level perspective of the kitten. Bright natural daylight filters through the canopy above, casting dappled shadows on the ground and illuminating the kitten's fur with warm highlights. The dominant color palette consists of vibrant greens from the foliage, warm orange tones from the kitten, and earthy browns from the soil and branches. The overall mood is gentle, curious, and serene, capturing a quiet moment of a young animal exploring its surroundings with cautious confidence.",
+      "captions": {
+        "formal": "A small orange tabby kitten with white chest and paw markings crouches among branches and foliage in a sunlit garden, then walks steadily toward a low-angle camera.",
+        "sarcastic": "Brilliant tactical advance by the orange tabby — covering about two feet of garden floor while maintaining unbroken eye contact with the one thing that can't run.",
+        "humorous_tech": "The orange tabby is rendering at roughly two frames per minute, slowly loading itself through the garden foliage and into the camera's foreground like a progress bar that refuses to skip ahead.",
+        "humorous_non_tech": "The kitten emerges from the garden foliage with the slow, deliberate confidence of someone who's already decided they're sitting in your lap and you just don't know it yet."
+      },
+      "timing": {
+        "frames": 13.3,
+        "describe": 7.2,
+        "caption": 21.4,
+        "total": 42.0
+      }
+    },
+    {
+      "task_id": "e3",
+      "category": "people",
+      "n_frames": 6,
+      "description": "The video shows a Black woman working at a computer in a modern, brightly lit office environment. She has dark hair styled in a high bun and wears a light beige button-up jacket over a vibrant orange top, accessorized with a delicate necklace and small earrings. Throughout the clip, she remains seated at a clean white desk, focused intently on a large black monitor positioned to her right. Her hands rest on a white keyboard and a black mouse, and she appears to be actively typing and navigating, with her gaze fixed steadily on the screen. Her expression is serious and concentrated, suggesting deep engagement with her work. The office setting features minimalist white desks, black ergonomic office chairs, and lush green potted plants that add a touch of nature to the space. In the background, glass partitions and what appears to be a coat rack with a blue garment are visible. The camera work consists of a slow, smooth upward tilt, gradually revealing more of the ceiling, which is adorned with distinctive large, circular white light fixtures that cast a bright, even glow throughout the room. The dominant color palette is composed of crisp whites, deep blacks, the warm orange of her shirt, and the fresh green of the plants. The overall mood is calm, professional, and industrious, capturing a quiet moment of focused productivity in a contemporary workspace.",
+      "captions": {
+        "formal": "A Black woman in a beige jacket and orange top sits at a white desk in a modern office, typing on a keyboard while viewing a large black monitor beside potted plants.",
+        "sarcastic": "A woman sits in concentrated silence at a white desk, and the camera responds by slowly tilting up to study the ceiling fixtures — the real star of any office video.",
+        "humorous_tech": "She's typing at a white keyboard with the kind of intense focus that can only mean the deploy is in fifteen minutes and the merge conflict is winning.",
+        "humorous_non_tech": "She's wearing a vibrant orange top to a bright white office, which is either a bold fashion statement or the result of getting dressed before the lights were on."
+      },
+      "timing": {
+        "frames": 12.0,
+        "describe": 8.6,
+        "caption": 34.1,
+        "total": 54.7
+      }
+    },
+    {
+      "task_id": "t01",
+      "category": "animals",
+      "n_frames": 6,
+      "description": "A wide, open grassy meadow stretches toward a distant tree line under a bright, low-hanging sun that casts a strong vertical lens flare down the center of the frame, suggesting either early morning or late afternoon golden hour. The camera remains static and positioned low to the ground throughout, capturing the expansive green field bordered by a dense row of tall, mostly bare trees on the left and a mix of evergreens and lighter-foliaged trees on the right. For the first portion of the clip, the scene is empty and still, dominated by the warm, hazy sunlight washing across the dew-speckled grass. Then a medium-sized dog with pointed ears and a tan-and-white coat suddenly enters from the left foreground, passing very close to the lens before turning and bounding away into the open field. The dog runs directly away from the camera, its figure shrinking steadily as it moves deeper into the meadow, eventually becoming a small silhouette against the sunlit grass in the distance. The overall palette is dominated by lush greens, warm golden yellows from the sun, and the dark silhouettes of the tree line, creating a peaceful, pastoral atmosphere. The lighting is dramatic and backlit, with the intense sun producing a hazy, dreamlike quality across the entire scene. No people, structures, or other animals are visible, and the weather appears clear and calm.",
+      "captions": {
+        "formal": "A tan-and-white dog with pointed ears enters a grassy meadow from the left foreground and runs directly away from a low-positioned camera toward a distant tree line under low-angle sunlight.",
+        "sarcastic": "The dog passes within inches of the camera and then sprints directly away into the open meadow — was there ever any doubt it would leave us with nothing but lens flare and empty grass?",
+        "humorous_tech": "The dog enters frame close to the lens, then sprints directly away until it's just a pixel against the sunlit meadow — basically a render-distance LOD transition happening in real time.",
+        "humorous_non_tech": "The dog came within inches of the camera, took one look at us, and chose to run the entire length of the meadow instead — the most polite rejection I've ever witnessed."
+      },
+      "timing": {
+        "frames": 12.1,
+        "describe": 8.4,
+        "caption": 17.0,
+        "total": 37.5
+      }
+    },
+    {
+      "task_id": "t02",
+      "category": "urban",
+      "n_frames": 6,
+      "description": "An elevated, wide-angle view captures a dense urban skyline, likely a major metropolitan waterfront, during what appears to be late afternoon or early evening under a clear, pale blue sky with a slight haze near the horizon. The camera executes a slow, smooth, continuous pan from left to right across the cityscape, gradually shifting the composition. On the left side of the frame, a cluster of tall residential and commercial towers dominates, with warm golden sunlight reflecting off their glass and stone facades. A prominent, slender spired skyscraper—resembling the Empire State Building—stands near the center of the skyline, serving as a visual anchor throughout the pan. To the right, a cluster of sleek, modern glass towers with reflective surfaces catches the sunlight, alongside what appears to be a large construction site with visible cranes. In the foreground, a wide river runs horizontally across the lower portion of the frame, bordered by piers, low-rise industrial-looking buildings, and several docked boats and ferries. As the camera pans rightward, the leftmost buildings gradually exit the frame while more of the waterfront and the modern tower cluster come into view, eventually revealing a distant, faint skyline on the far right horizon. The overall mood is calm and majestic, characterized by the warm, golden-hour lighting that contrasts with the cool blue tones of the sky and water, highlighting the scale and density of the urban environment.",
+      "captions": {
+        "formal": "A slow left-to-right camera pan captures an urban waterfront skyline during late afternoon, showing residential and commercial towers, a spired skyscraper, and a river with docked boats in the foreground.",
+        "sarcastic": "Just a casual pan across a few dozen skyscrapers and a riverfront, nothing worth getting excited about unless you've never seen buildings before.",
+        "humorous_tech": "The skyline is rendering one building at a time as the camera pans, and honestly this load time feels about right for a city with that many glass towers still buffering on the right.",
+        "humorous_non_tech": "This is what looking out over a river full of ferries and a skyline full of cranes looks like when someone insists on taking it all in at the pace of a Sunday stroll."
+      },
+      "timing": {
+        "frames": 12.1,
+        "describe": 5.3,
+        "caption": 12.3,
+        "total": 29.8
+      }
+    },
+    {
+      "task_id": "t03",
+      "category": "nature",
+      "n_frames": 6,
+      "description": "The video captures a serene, static wide shot of a vivid sunset over a large body of water, likely an ocean bay or harbor, with a distant silhouetted shoreline visible along the horizon. The sky dominates the upper two-thirds of the frame, filled with a dramatic display of rippled, textured clouds painted in intense shades of magenta, hot pink, and deep purple, while a brilliant band of golden-yellow light glows along the horizon where the sun has just set or is setting. The water in the foreground occupies the lower third, its gently rippling surface reflecting the warm pink and orange tones of the sky above, creating a mirror-like color harmony across the scene. A faint, dark silhouette of what appears to be a distant cityscape or industrial shoreline stretches across the horizon, with small structures or possibly ships barely discernible against the bright glow. The camera remains completely stationary throughout the clip, maintaining a fixed horizon line and consistent framing, suggesting a tripod-mounted or stabilized setup. The lighting is entirely natural, characterized by the warm, saturated palette typical of the \"golden hour\" or twilight period, with no artificial light sources visible. The overall mood is tranquil, contemplative, and visually striking, evoking a sense of calm and natural beauty. There are no people, animals, or moving subjects visible — the only subtle motion comes from the gentle undulation of the water's surface, while the sky and clouds appear largely unchanged across the duration of the clip, indicating either a very brief recording or a scene of remarkable atmospheric stillness.",
+      "captions": {
+        "formal": "A stationary camera captures a sunset over a body of water, with rippled magenta and purple clouds filling the sky above a silhouetted shoreline along the horizon.",
+        "sarcastic": "A tripod stares at a sunset over a harbor and refuses to move, which is exactly the kind of heroic commitment to doing absolutely nothing I aspire to.",
+        "humorous_tech": "Nature is rendering a sunset over a harbor at max GPU with magenta and purple clouds, and the water below just mirrors it because it couldn't afford its own texture.",
+        "humorous_non_tech": "The sky pulled out all its magenta and purple for this harbor sunset, and the water underneath just copied the whole thing like it did the work itself."
+      },
+      "timing": {
+        "frames": 16.6,
+        "describe": 4.2,
+        "caption": 8.9,
+        "total": 29.6
+      }
+    },
+    {
+      "task_id": "t04",
+      "category": "urban",
+      "n_frames": 6,
+      "description": "The video captures a busy urban scramble intersection from an elevated, static vantage point, likely overlooking a famous Japanese crossing given the East Asian signage visible on surrounding buildings. The scene is framed by a rooftop structure in the foreground—appearing to be a station entrance with metallic panels and ventilation equipment—and a dense cluster of commercial high-rises in the background, including a prominent white building with a large digital billboard displaying blue-toned advertisements. Throughout the clip, the camera remains fixed, documenting the rhythmic flow of pedestrian and vehicular traffic. At the start, a white and green city bus crosses the intersection from left to right while pedestrians wait at the curbs. As the sequence progresses, the traffic lights cycle repeatedly: vehicles including taxis (notably a yellow one), sedans, delivery trucks, and buses pass through, followed by waves of pedestrians flooding the multiple converging crosswalks in all directions. The crowd density fluctuates—some moments show nearly empty crosswalks, while others reveal dense streams of people in varied clothing colors (blacks, whites, blues, and occasional bright accents) crossing simultaneously. The lighting is soft and diffused, suggesting an overcast day or late afternoon, casting minimal shadows. The dominant palette consists of gray asphalt, stark white crosswalk stripes, and the muted tones of urban architecture, punctuated by the bright colors of vehicles and billboards. The overall mood conveys the organized chaos and relentless energy of a major metropolitan hub, with the constant ebb and flow of commuters creating a hypnotic, pulsating rhythm characteristic of dense city life.",
+      "captions": {
+        "formal": "A fixed elevated camera overlooking a Japanese scramble intersection documents the alternating flow of buses, taxis, and pedestrians crossing multiple converging crosswalks amid commercial high-rises.",
+        "sarcastic": "The scramble intersection empties out completely and then refills seconds later in every direction — a perfectly choreographed system for getting hundreds of people to the exact opposite corner.",
+        "humorous_tech": "This scramble intersection runs like a perfectly timed round-robin scheduler — vehicles get their time slice, then pedestrians flood every crosswalk at once, and that yellow taxi is the process that keeps trying to steal extra cycles.",
+        "humorous_non_tech": "Watching the crosswalks go from completely empty to wall-to-wall people is exactly like a Monday morning — a brief moment of peace before everyone converges on you from every possible direction at once."
+      },
+      "timing": {
+        "frames": 12.7,
+        "describe": 5.1,
+        "caption": 13.0,
+        "total": 30.8
+      }
+    },
+    {
+      "task_id": "t05",
+      "category": "nature",
+      "n_frames": 6,
+      "description": "An aerial drone shot glides forward and gradually tilts upward over a rugged mountain range, revealing an expansive landscape of forested peaks and exposed granite outcrops. The terrain is dominated by dense, dark green vegetation blanketing the slopes, punctuated by clusters of pale gray and tan boulders that jut sharply from the ridgelines, particularly along a prominent spine of rock running diagonally through the right side of the frame. As the camera advances, the foreground rocky formations slowly recede while a distant, sharply peaked summit comes into clearer view in the center-left background. Far beyond the mountains, a hazy, low-contrast cityscape stretches across the horizon, its buildings barely distinguishable through atmospheric haze. The sky transitions from a narrow band of pale blue at the top of the early frames to occupying nearly half the composition by the final frame, suggesting a slow upward tilt of the camera. Lighting is soft and diffused, with no harsh shadows, indicating either an overcast day or hazy atmospheric conditions, possibly morning or late afternoon. The overall color palette is muted and naturalistic, dominated by deep forest greens, weathered stone grays, and a desaturated cyan-blue sky. The mood is serene, vast, and contemplative, evoking the quiet grandeur of an untouched wilderness viewed from above. No human subjects, animals, or moving objects are visible; the only motion is the steady, smooth forward and upward sweep of the camera itself.",
+      "captions": {
+        "formal": "An aerial drone moves forward and tilts upward over a forested mountain range with exposed granite outcrops, revealing a distant peaked summit and a hazy cityscape on the horizon.",
+        "sarcastic": "The drone tilts upward to trade rugged granite peaks and forested slopes for a bigger patch of washed-out sky — because who travels over a mountain range to look at mountains?",
+        "humorous_tech": "The drone's slow forward sweep is basically a loading bar revealing a distant summit, and like every progress bar it stalls near the end while the hazy cityscape in the background buffers indefinitely.",
+        "humorous_non_tech": "The forested slopes and granite boulders sit there in complete silence, totally unbothered by the camera sweeping overhead — the same energy I bring to ignoring chores until someone mentions them."
+      },
+      "timing": {
+        "frames": 13.5,
+        "describe": 3.2,
+        "caption": 18.4,
+        "total": 35.1
+      }
+    },
+    {
+      "task_id": "t06",
+      "category": "technology",
+      "n_frames": 6,
+      "description": "A close-up, shallow-focus shot captures a pair of hands with a darker skin tone typing on a silver laptop keyboard, viewed from a low angle just above the keys. The video begins with a single right hand hovering above the keyboard, a silver ring visible on one finger, before the fingers descend to press the keys. As the action progresses, both hands come into frame, fingers moving rhythmically across the keys in a steady typing motion, with the left hand joining in to support the work. The setting appears to be an indoor space, likely near a window, as soft, warm, golden light filters through what looks like a sheer curtain in the heavily blurred background, creating a bokeh effect. The dominant color palette consists of warm amber and golden tones, contrasted with the cool silver of the laptop. The lighting suggests either early morning or late afternoon, casting a gentle glow over the scene. The camera remains static throughout, maintaining its tight focus on the hands and keyboard while keeping the background out of focus, emphasizing the intimate, concentrated nature of the activity. The overall mood is calm, focused, and contemplative, evoking a sense of quiet productivity or personal work in a peaceful, sunlit environment.",
+      "captions": {
+        "formal": "A pair of hands with a darker skin tone types rhythmically on a silver laptop keyboard in a low-angle close-up shot, with warm golden light from a nearby window illuminating the scene.",
+        "sarcastic": "A right hand hovers, then descends onto a silver laptop keyboard — a moment of suspense on par with watching paint dry, now with golden-hour ambiance.",
+        "humorous_tech": "These fingers are typing at a steady rhythm, which means the real bottleneck is somewhere between the keyboard and whatever merge conflict is waiting on the other end.",
+        "humorous_non_tech": "Someone typing near a window in golden afternoon light — the kind of peaceful focus that lasts exactly until a family member walks in asking if you've seen their glasses."
+      },
+      "timing": {
+        "frames": 11.2,
+        "describe": 3.4,
+        "caption": 14.2,
+        "total": 28.8
+      }
+    },
+    {
+      "task_id": "t07",
+      "category": "urban",
+      "n_frames": 6,
+      "description": "The video captures a nighttime drive through a wet urban street, filmed from inside a moving vehicle looking out through what appears to be a side window, with dark framing visible around the edges of the frame. The scene is dominated by deep blacks and punctuated by scattered points of artificial light: warm yellow street lamps lining the right side of the road, glowing traffic signals that shift from red in the early portion of the clip to green as the vehicle progresses, and the bright white headlights of an oncoming or leading vehicle. The road surface is visibly wet, creating long, shimmering reflections of the lights that stretch across the asphalt in streaks of yellow, red, and green. Along the right side, dimly lit storefronts or buildings are visible, including what appears to be a small illuminated sign with characters in an East Asian script, though the text is too small and blurry to read clearly. The camera work is a continuous forward tracking shot from the passenger perspective, with subtle motion blur and lens flares from the bright light sources creating a hazy, dreamlike quality. The overall mood is quiet, atmospheric, and slightly melancholic, evoking the lonely feeling of a late-night drive through a rain-dampened city. No people are clearly visible, and the only movement comes from the vehicle's forward progress and the shifting reflections on the wet pavement.",
+      "captions": {
+        "formal": "A vehicle travels forward through a wet urban street at night while traffic signals shift from red to green and street lamps cast long reflections across the damp asphalt.",
+        "sarcastic": "Spectacular achievement by the traffic lights, managing to cycle from red to green just in time for absolutely nobody to be crossing this empty rain-soaked street.",
+        "humorous_tech": "The traffic lights just deployed a red-to-green update and the wet asphalt is rendering every reflection at max resolution like a GPU with nothing better to do at this hour.",
+        "humorous_non_tech": "Nothing says 'I have nowhere important to be at this hour' quite like admiring the way every street lamp looks twice as long when it's raining."
+      },
+      "timing": {
+        "frames": 33.8,
+        "describe": 3.2,
+        "caption": 9.3,
+        "total": 46.3
+      }
+    },
+    {
+      "task_id": "t08",
+      "category": "people",
+      "n_frames": 6,
+      "description": "Three friends sit around a small square wooden table on an outdoor rooftop patio, engaged in lively conversation. On the left, a man with short dark hair wears a light gray t-shirt and dark pants, gesturing animatedly with his hands as he speaks, at one point raising his arm and later pointing to his chest. In the center, a woman with curly dark hair pulled up wears a blue denim button-up shirt; she smiles broadly and laughs throughout, her expression warm and engaged. On the right, a man with longer dark wavy hair and a beard wears a dark navy polo shirt and gray pants, listening attentively with his hand resting near his chin or face. Three glasses of amber-colored beer sit on the table in front of them. The setting is a rooftop terrace with a low concrete wall and metal railing, decorated with a string of bulb lights overhead. Behind them, a dense urban skyline of tall glass-and-concrete high-rise buildings fills the background, suggesting a major city. The lighting is soft and warm, indicating late afternoon or early evening, with clear skies and no visible weather changes. The camera remains static throughout, maintaining a consistent medium shot framing of the three subjects. The dominant color palette features the warm amber of the beer, the cool blues of the woman's shirt and the man's polo, the neutral gray of the t-shirt, and the muted beige and gray tones of the surrounding architecture. The overall mood is casual, friendly, and relaxed, capturing a candid social moment among friends enjoying drinks together.",
+      "captions": {
+        "formal": "Three individuals sit around a wooden table on a rooftop terrace with an urban skyline behind them, drinking beer and conversing as one man gestures while speaking.",
+        "sarcastic": "Three friends gather on a rooftop with amber beer and a full skyline backdrop, and the man on the left still believes the real performance is his hand gestures.",
+        "humorous_tech": "Three friends stuck in a rooftop standup — the guy on the left keeps blocking the thread with hand gestures while the other two wait to merge to beer o'clock.",
+        "humorous_non_tech": "The guy on the left is gesturing like he's retelling the story for the third time tonight, and honestly the beer isn't even empty yet."
+      },
+      "timing": {
+        "frames": 12.0,
+        "describe": 4.6,
+        "caption": 11.7,
+        "total": 28.3
+      }
+    },
+    {
+      "task_id": "t09",
+      "category": "nature",
+      "n_frames": 6,
+      "description": "A static camera positioned low on a pebble-strewn shoreline captures a continuous view of ocean waves rolling in and breaking against a curving beach, with a large, steep headland dominating the background. The cliff face is heavily eroded, showing exposed gray-brown rock and soil along its vertical drop, while its upper slopes and crest are blanketed in dense, vibrant green vegetation that extends down toward the sand. The beach itself is composed of small, rounded gray and brown stones rather than fine sand, and it sweeps in a gentle arc from the foreground into the distance, meeting the base of the cliff. Throughout the sequence, successive waves crest and collapse into white foam as they reach the shallows, with the surf line advancing and retreating across the wet pebbles in a rhythmic, repeating pattern. The ocean water displays a muted blue-green hue, and the white froth of the breaking waves contrasts sharply against the darker tones of the wet beach. The sky above appears pale and hazy, suggesting either overcast conditions or soft, diffused daylight, casting an even, shadowless illumination across the scene. There are no people, animals, boats, or man-made structures visible anywhere in the frame. The overall mood is tranquil and solitary, emphasizing the natural, untouched quality of the rugged coastline, with the only movement being the steady, hypnotic motion of the surf.",
+      "captions": {
+        "formal": "Ocean waves repeatedly crest and collapse into white foam across a curving pebble beach, with a steep, vegetation-covered headland rising in the background under hazy daylight.",
+        "sarcastic": "The ocean keeps sending wave after wave at a beach made of stones that have survived millennia of exactly this — who could have guessed the pebbles would hold their ground?",
+        "humorous_tech": "The ocean's been running the same wave-deploy loop against that pebble beach for centuries — no merge conflict, no rollback, just an infinite CI/CD pipeline with zero user feedback.",
+        "humorous_non_tech": "That headland has been standing there fully dressed in green vegetation watching waves crash on the same pebble beach all day — easily the most patient thing on the entire coastline."
+      },
+      "timing": {
+        "frames": 12.8,
+        "describe": 3.1,
+        "caption": 12.3,
+        "total": 28.2
+      }
+    },
+    {
+      "task_id": "t10",
+      "category": "urban",
+      "n_frames": 6,
+      "description": "The video captures a bustling, covered railway station with a high, exposed metal truss roof illuminated by rows of bright overhead lights, suggesting an indoor or nighttime setting. The polished platform floor reflects the ceiling lights and overhead structures, creating a mirror-like effect. A static camera, positioned at a low angle on the platform, observes the scene throughout. In the foreground, a man wearing a red shirt and carrying a backpack stands near the platform edge, later sitting on a metal bench alongside other waiting passengers. Across the tracks, a stationary train with a distinctive yellow front and purple/maroon body is visible, with passengers boarding or disembarking through its open doors. As the video progresses, the crowd on the opposite platform shifts, with people in colorful traditional clothing—some appearing to be saris—moving about, sitting on benches, or standing near the train. Later, a second train with similar yellow and purple livery arrives on the left track, while a man with a backpack walks away from the camera down the platform. Digital advertising screens hang from the ceiling, displaying bright green and white graphics with phone numbers. The overall atmosphere is busy yet orderly, characteristic of a major commuter hub, with the artificial lighting casting a cool, slightly greenish tone across the scene.",
+      "captions": {
+        "formal": "A man in a red shirt with a backpack waits at a covered railway platform beneath an exposed metal truss roof while passengers board a yellow and purple train across the tracks.",
+        "sarcastic": "Just a quiet little evening at the covered railway station, where the platform floor politely mirrors every overhead light so you can admire the ceiling twice.",
+        "humorous_tech": "Second train with matching yellow and purple livery just pulled into the left track — clearly the station is running multiple instances of the same container and hoping nobody notices.",
+        "humorous_non_tech": "The man in the red shirt stood by the platform edge, then sat on the bench, which is roughly the same commute arc the rest of us ride every Monday."
+      },
+      "timing": {
+        "frames": 12.3,
+        "describe": 3.8,
+        "caption": 3.7,
+        "total": 19.8
+      }
+    },
+    {
+      "task_id": "t11",
+      "category": "food",
+      "n_frames": 6,
+      "description": "A person wearing a light-colored, finely striped apron is preparing food at a wooden cutting board, captured in a tight close-up that focuses on their hands and the chopping action. The individual uses a large stainless steel chef's knife to dice what appears to be zucchini or cucumber into small, uniform cubes, with the pile of chopped pieces steadily growing on the board throughout the sequence. In the foreground, a dark pan already contains some chopped vegetables, while fresh green lettuce leaves and a bottle with a red cap (possibly a seasoning container) sit to the right. The background reveals blurred green foliage, suggesting an outdoor or semi-outdoor kitchen setting, possibly a garden or patio. The lighting is soft and natural, indicating daytime with diffused sunlight that creates a calm, domestic atmosphere. The camera remains mostly static with a shallow depth of field, keeping the hands and knife in sharp focus while blurring the foreground and background elements. As the action progresses, the person finishes a chopping motion, lifts the knife with diced pieces clinging to the blade, and uses their other hand to slide the remaining chopped vegetables off the blade onto the cutting board. The dominant color palette consists of fresh greens from the vegetables and foliage, warm wood tones from the cutting board, and the neutral beige of the apron, creating a wholesome, home-cooking mood.",
+      "captions": {
+        "formal": "A person in a striped apron dices zucchini into uniform cubes on a wooden cutting board with a chef's knife, while a dark pan and green lettuce sit nearby in an outdoor kitchen setting.",
+        "sarcastic": "Truly masterful knife work here — the zucchini never stood a chance against those perfectly uniform cubes piling up on the cutting board.",
+        "humorous_tech": "The zucchini is being recursively diced into smaller chunks on a wooden cutting board — basically garbage collection, except the pile keeps growing instead of freeing up memory.",
+        "humorous_non_tech": "The amount of precision going into these zucchini cubes is exactly the kind of effort that disappears the second they hit that pan and nobody notices."
+      },
+      "timing": {
+        "frames": 13.4,
+        "describe": 7.7,
+        "caption": 10.4,
+        "total": 31.5
+      }
+    },
+    {
+      "task_id": "t12",
+      "category": "sports",
+      "n_frames": 6,
+      "description": "The video captures a brief scene at an outdoor athletics stadium, filmed from a static, ground-level camera positioned alongside a reddish-brown running track. The track surface is marked with crisp white lane lines and a large painted \"1\" designating the innermost lane. Beyond the track lies a narrow strip of green grass, followed by a dark metal barrier fence that separates the running surface from a section of empty, light-colored stadium seating arranged in tiered rows. Dense, dark green trees form a shadowy backdrop behind the stands, suggesting the venue is surrounded by a park or wooded area. The lighting is bright and natural, with strong sunlight casting sharp shadows on the track, indicating a clear, sunny day. The video begins with the track completely empty and still. After a few moments, a shirtless man wearing blue athletic shorts and dark running shoes enters the frame from the left, sprinting at a fast pace across the foreground. His form shows a powerful, mid-stride running motion with arms pumping and legs extended. He traverses the visible portion of the track from left to right and quickly exits the frame, leaving the scene empty once again. The overall mood is quiet and solitary, emphasizing the lone athlete's effort against the stillness of the unoccupied stadium. The color palette is dominated by the warm terracotta red of the track, the deep greens of the grass and trees, and the pale tones of the empty seats.",
+      "captions": {
+        "formal": "A shirtless man in blue athletic shorts sprints from left to right across a reddish-brown running track in an outdoor stadium with empty tiered seating visible beyond a metal barrier fence.",
+        "sarcastic": "A solitary runner crosses the track while hundreds of empty seats watch in complete silence — easily the quietest crowd this venue has ever hosted.",
+        "humorous_tech": "A lone process executes a full sprint across the track while the stadium idles at zero concurrent users — basically a production environment on a Sunday morning.",
+        "humorous_non_tech": "He booked it across that track faster than I've ever moved for anything short of the ice cream truck, and the empty stadium still didn't notice."
+      },
+      "timing": {
+        "frames": 15.0,
+        "describe": 3.5,
+        "caption": 8.2,
+        "total": 26.7
+      }
+    },
+    {
+      "task_id": "t13",
+      "category": "weather",
+      "n_frames": 6,
+      "description": "The video presents a documentary-style sequence about tropical cyclones, alternating between dark, computer-generated globe visualizations and high-resolution satellite imagery of storm systems. The opening shows a dimly lit, gray-toned globe centered on North America, overlaid with numerous curving yellow and green lines that trace the historical paths of storms across the Atlantic basin, Caribbean, and Gulf of Mexico, with a small \"2010\" label in the upper left. The view then cuts to a vivid satellite image of a massive swirling cloud system over the ocean near a coastline, with a red-bordered label reading \"Tropical cyclone\" and text in the lower right identifying it as \"Hurricane Sandy Tropical cyclone 2012.\" The sequence returns to the dark globe, this time labeled \"1994,\" showing fewer, fainter green track lines, before advancing to another globe view labeled \"2011\" with a denser network of yellow and green storm tracks. A striking satellite image follows, displaying a well-defined hurricane with a clear circular eye surrounded by tightly wound spiral cloud bands over deep blue ocean waters, with landmasses visible at the edges. The video concludes with a cinematic view from space, showing the curved horizon of Earth against the blackness of space, with a bright sun glinting along the atmospheric edge, accompanied by the text \"EARTH RIGHT NOW\" and the NASA logo. The overall mood is scientific and informative, with a dramatic, awe-inspiring tone emphasized by the contrast between the dark, data-rich globe visualizations and the luminous, powerful satellite imagery of the storms themselves.",
+      "captions": {
+        "formal": "A documentary sequence alternates computer-generated globe visualizations labeled with years and satellite imagery of tropical cyclones over the Atlantic basin before concluding with a view of Earth from space.",
+        "sarcastic": "A dark globe covered in curving storm tracks from 1994 to 2011, and every year we act surprised when one shows up at the coast — who could have predicted it?",
+        "humorous_tech": "The globe is rendering storm tracks from 1994 to 2011 and the Atlantic basin is clearly running an unpatched legacy system that keeps spawning the same bug every hurricane season.",
+        "humorous_non_tech": "Hurricane Sandy's satellite photo has a more well-defined eye than I've had on any Monday morning, and it's spinning over the ocean with considerably more purpose."
+      },
+      "timing": {
+        "frames": 5.7,
+        "describe": 4.0,
+        "caption": 14.0,
+        "total": 23.7
+      }
+    },
+    {
+      "task_id": "t14",
+      "category": "weather",
+      "n_frames": 6,
+      "description": "A static close-up shot captures the surface of a body of water, likely a pond or still pool, during what appears to be a steady rainfall. The camera remains fixed throughout, framing only the water's surface with no visible horizon or shoreline. Across the sequence, raindrops continuously strike the water, generating concentric circular ripples that expand outward, overlap, and interfere with one another in an ever-shifting pattern. The water acts as a mirror, reflecting the environment above: the left portion of the frame shows a pale, almost white reflection suggesting an overcast sky, while the right and central areas are dominated by deep green reflections of overhanging foliage and trees. Occasional hints of yellow-green suggest leaves or branches catching diffused light. The color palette is muted and naturalistic, consisting of soft whites, various shades of green, and dark shadowy tones along the edges. Lighting is even and diffused, consistent with cloudy weather, with no harsh shadows or direct sunlight visible. The overall mood is tranquil, meditative, and atmospheric, evoking a quiet, contemplative moment in nature. The continuous generation of new ripples against the persistent reflections creates a hypnotic, rhythmic visual texture throughout the clip.",
+      "captions": {
+        "formal": "A fixed close-up shot shows raindrops striking the surface of a pond, producing overlapping circular ripples while the water reflects overcast sky and overhanging green foliage.",
+        "sarcastic": "Raindrops land on a still pond and make some circles — a thoroughly gripping spectacle that, yes, is still more than most of us accomplished today.",
+        "humorous_tech": "This pond is rendering ripples in real-time across every raindrop impact, and unlike my React app, the interference patterns actually look intentional.",
+        "humorous_non_tech": "The rain's been drumming out little circles on this pond for the whole clip, which is still more productive than most of my afternoons."
+      },
+      "timing": {
+        "frames": 3.6,
+        "describe": 3.2,
+        "caption": 22.4,
+        "total": 29.2
+      }
+    }
+  ],
+  "grades": [
+    {
+      "task_id": "e1",
+      "style": "formal",
+      "caption": "A time-lapse captures a multi-lane urban thoroughfare flanked by autumn trees, with vehicles rendered as motion-blur streaks and high-rise apartment towers visible in the background against a hazy sky.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "All claims in the caption are directly supported by the video description.",
+      "style_reason": "",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e1",
+      "style": "sarcastic",
+      "caption": "An elevated time-lapse of a multi-lane thoroughfare captures what is essentially a few blurry lines moving past some yellow trees and a building with a cross on it.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately reduces the time-lapse, motion blur, yellow trees, and church to their basic elements without inventing details.",
+      "style_reason": "Dry and ironic, effectively mocking the grandeur of the time-lapse by reducing it to mundane visual components.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e1",
+      "style": "humorous_tech",
+      "caption": "The traffic on this multi-lane thoroughfare is rendering at about twelve frames per hour, and every vehicle is just a CSS blur filter the city forgot to remove.",
+      "accuracy": 0.8,
+      "style_match": 0.95,
+      "accuracy_reason": "Accurately references the multi-lane road, time-lapse effect, and vehicle motion blur, but omits the autumn foliage and urban backdrop.",
+      "style_reason": "Excellent use of tech jargon (rendering, CSS blur filter) to humorously describe the time-lapse and motion blur.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e1",
+      "style": "humorous_non_tech",
+      "caption": "Rush hour on this golden-tree-lined boulevard looks exactly like my motivation after 3 p.m. — technically still moving, but nobody's getting anywhere fast.",
+      "accuracy": 0.85,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately captures the golden-tree-lined street and slow-moving/heavy traffic, though it omits the time-lapse and cityscape details.",
+      "style_reason": "Uses relatable, everyday humor about afternoon motivation without any technical jargon, fitting the style well.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e2",
+      "style": "formal",
+      "caption": "A small orange tabby kitten with white chest and paw markings crouches among branches and foliage in a sunlit garden, then walks steadily toward a low-angle camera.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every detail in the caption is directly supported by the video description, including the kitten's appearance, actions, and the camera angle.",
+      "style_reason": "The caption is professional, objective, and strictly factual, perfectly matching the formal documentary style requested.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e2",
+      "style": "sarcastic",
+      "caption": "Brilliant tactical advance by the orange tabby — covering about two feet of garden floor while maintaining unbroken eye contact with the one thing that can't run.",
+      "accuracy": 0.95,
+      "style_match": 0.95,
+      "accuracy_reason": "Accurately describes the orange tabby, its forward movement, steady eye contact, and the static camera, with only a minor estimation of distance.",
+      "style_reason": "Perfectly captures a dry, ironic tone by framing the kitten's cautious steps as a 'tactical advance' against a static camera.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e2",
+      "style": "humorous_tech",
+      "caption": "The orange tabby is rendering at roughly two frames per minute, slowly loading itself through the garden foliage and into the camera's foreground like a progress bar that refuses to skip ahead.",
+      "accuracy": 0.95,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately captures the orange tabby, slow deliberate movement through foliage, and approach toward the camera; no invented details.",
+      "style_reason": "Clever tech metaphor (rendering, FPS, progress bar) applied to the kitten's slow approach; genuinely funny and descriptive.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e2",
+      "style": "humorous_non_tech",
+      "caption": "The kitten emerges from the garden foliage with the slow, deliberate confidence of someone who's already decided they're sitting in your lap and you just don't know it yet.",
+      "accuracy": 0.95,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately captures the kitten, its slow deliberate approach from the foliage, and the garden setting without inventing visual details.",
+      "style_reason": "Perfectly uses relatable, everyday humor to describe the kitten's confident approach without any technical jargon.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e3",
+      "style": "formal",
+      "caption": "A Black woman in a beige jacket and orange top sits at a white desk in a modern office, typing on a keyboard while viewing a large black monitor beside potted plants.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every detail in the caption is directly supported by the video description.",
+      "style_reason": "The caption is objective, factual, and strictly covers subjects, actions, and setting without evaluative language.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e3",
+      "style": "sarcastic",
+      "caption": "A woman sits in concentrated silence at a white desk, and the camera responds by slowly tilting up to study the ceiling fixtures — the real star of any office video.",
+      "accuracy": 1.0,
+      "style_match": 0.95,
+      "accuracy_reason": "Every claim about the woman, her desk, her concentration, and the camera tilting up to the ceiling fixtures is directly supported by the description.",
+      "style_reason": "The caption delivers a dry, lightly mocking observation about the camera focusing on the ceiling instead of the worker, fitting the sarcastic style perfectly without being mean.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e3",
+      "style": "humorous_tech",
+      "caption": "She's typing at a white keyboard with the kind of intense focus that can only mean the deploy is in fifteen minutes and the merge conflict is winning.",
+      "accuracy": 0.9,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately describes the woman typing at a white keyboard with intense focus, with the rest being a humorous interpretation of her expression.",
+      "style_reason": "Perfectly matches the humorous_tech style by using deploy and merge conflict jokes to explain her intense focus.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "e3",
+      "style": "humorous_non_tech",
+      "caption": "She's wearing a vibrant orange top to a bright white office, which is either a bold fashion statement or the result of getting dressed before the lights were on.",
+      "accuracy": 0.8,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately notes the orange top and bright white office, but omits the subject's actions and other specific details.",
+      "style_reason": "Uses relatable everyday humor without any technical jargon, fitting the requested style well.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t01",
+      "style": "formal",
+      "caption": "A tan-and-white dog with pointed ears enters a grassy meadow from the left foreground and runs directly away from a low-positioned camera toward a distant tree line under low-angle sunlight.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every detail in the caption is directly supported by the video description, including the dog's appearance, entry point, movement, camera position, and lighting.",
+      "style_reason": "The caption is strictly factual, objective, and professional, perfectly matching the requested formal documentary style without any evaluative language.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t01",
+      "style": "sarcastic",
+      "caption": "The dog passes within inches of the camera and then sprints directly away into the open meadow — was there ever any doubt it would leave us with nothing but lens flare and empty grass?",
+      "accuracy": 1.0,
+      "style_match": 0.9,
+      "accuracy_reason": "Every detail about the dog passing close, running away, and the resulting lens flare and empty grass is directly supported by the description.",
+      "style_reason": "The caption is dry, lightly mocking, and specifically ties the dog's exit to the video's unique elements like the lens flare and empty grass.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t01",
+      "style": "humorous_tech",
+      "caption": "The dog enters frame close to the lens, then sprints directly away until it's just a pixel against the sunlit meadow — basically a render-distance LOD transition happening in real time.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim about the dog entering close, running away, and shrinking against the sunlit meadow is directly supported by the description.",
+      "style_reason": "",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t01",
+      "style": "humorous_non_tech",
+      "caption": "The dog came within inches of the camera, took one look at us, and chose to run the entire length of the meadow instead — the most polite rejection I've ever witnessed.",
+      "accuracy": 0.8,
+      "style_match": 1.0,
+      "accuracy_reason": "Slight invention of the dog looking at 'us', but accurately captures the dog passing close to the camera and running away across the meadow.",
+      "style_reason": "Perfectly captures relatable, everyday humor about rejection without any technical jargon.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t02",
+      "style": "formal",
+      "caption": "A slow left-to-right camera pan captures an urban waterfront skyline during late afternoon, showing residential and commercial towers, a spired skyscraper, and a river with docked boats in the foreground.",
+      "accuracy": 0.95,
+      "style_match": 1.0,
+      "accuracy_reason": "All claims are supported by the description; minor omission of construction cranes and distant skyline but no inaccuracies.",
+      "style_reason": "Objective, factual, professional tone with no evaluative or emotional language.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t02",
+      "style": "sarcastic",
+      "caption": "Just a casual pan across a few dozen skyscrapers and a riverfront, nothing worth getting excited about unless you've never seen buildings before.",
+      "accuracy": 0.85,
+      "style_match": 0.8,
+      "accuracy_reason": "Captures the pan, skyscrapers, and riverfront accurately, though it omits specific details like the golden-hour lighting and construction cranes.",
+      "style_reason": "Dry and lightly mocking tone fits the sarcastic request well, though the ending phrase feels slightly stock.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t02",
+      "style": "humorous_tech",
+      "caption": "The skyline is rendering one building at a time as the camera pans, and honestly this load time feels about right for a city with that many glass towers still buffering on the right.",
+      "accuracy": 0.65,
+      "style_match": 0.85,
+      "accuracy_reason": "Captures the pan and glass towers on the right but omits the river, spired skyscraper, golden-hour lighting, and waterfront details.",
+      "style_reason": "Funny tech framing using 'rendering,' 'load time,' and 'buffering' applied to the panning cityscape, fitting the requested style well.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t02",
+      "style": "humorous_non_tech",
+      "caption": "This is what looking out over a river full of ferries and a skyline full of cranes looks like when someone insists on taking it all in at the pace of a Sunday stroll.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately captures the river, ferries, skyline, cranes, and the slow panning action, though it omits the golden-hour lighting and specific buildings.",
+      "style_reason": "Uses relatable, everyday humor ('pace of a Sunday stroll') without any technical jargon while clearly describing the video.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t03",
+      "style": "formal",
+      "caption": "A stationary camera captures a sunset over a body of water, with rippled magenta and purple clouds filling the sky above a silhouetted shoreline along the horizon.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "All claims about the stationary camera, sunset, water, cloud colors, and silhouetted shoreline are directly supported by the description.",
+      "style_reason": "The caption is strictly factual, objective, and free of evaluative language or emotional adjectives, perfectly matching the formal style.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t03",
+      "style": "sarcastic",
+      "caption": "A tripod stares at a sunset over a harbor and refuses to move, which is exactly the kind of heroic commitment to doing absolutely nothing I aspire to.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately reflects the stationary camera setup, sunset over a harbor, and lack of moving subjects.",
+      "style_reason": "Perfectly captures a dry, ironic tone by playfully mocking the video's complete stillness without being mean.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t03",
+      "style": "humorous_tech",
+      "caption": "Nature is rendering a sunset over a harbor at max GPU with magenta and purple clouds, and the water below just mirrors it because it couldn't afford its own texture.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Caption accurately mentions the harbor, magenta and purple clouds, and the water mirroring the sky, all supported by the description.",
+      "style_reason": "Uses tech jargon ('rendering', 'max GPU', 'texture') to create a genuinely funny observation about the vivid colors and reflection.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t03",
+      "style": "humorous_non_tech",
+      "caption": "The sky pulled out all its magenta and purple for this harbor sunset, and the water underneath just copied the whole thing like it did the work itself.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately describes the magenta/purple sky, harbor sunset, and the water's mirror-like reflection without inventing details.",
+      "style_reason": "Uses relatable, everyday humor about copying work to describe the reflection, with no technical jargon.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t04",
+      "style": "formal",
+      "caption": "A fixed elevated camera overlooking a Japanese scramble intersection documents the alternating flow of buses, taxis, and pedestrians crossing multiple converging crosswalks amid commercial high-rises.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim about the camera, setting, subjects, and actions is directly supported by the video description.",
+      "style_reason": "The caption is professional, objective, and factual, perfectly matching the requested news agency or documentary archive style.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t04",
+      "style": "sarcastic",
+      "caption": "The scramble intersection empties out completely and then refills seconds later in every direction — a perfectly choreographed system for getting hundreds of people to the exact opposite corner.",
+      "accuracy": 0.85,
+      "style_match": 0.9,
+      "accuracy_reason": "Slight exaggeration in 'empties out completely' vs. 'nearly empty,' but the scramble-crossing dynamics and dense crowds are well supported.",
+      "style_reason": "Dry, specific sarcasm about the choreographed chaos of a scramble intersection; effortless and not formulaic.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t04",
+      "style": "humorous_tech",
+      "caption": "This scramble intersection runs like a perfectly timed round-robin scheduler — vehicles get their time slice, then pedestrians flood every crosswalk at once, and that yellow taxi is the process that keeps trying to steal extra cycles.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Caption accurately describes the scramble intersection, the alternating traffic/pedestrian flow, and the presence of a yellow taxi.",
+      "style_reason": "Perfectly applies programming concepts (round-robin scheduler, time slice, stealing cycles) to the traffic flow in a genuinely funny way.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t04",
+      "style": "humorous_non_tech",
+      "caption": "Watching the crosswalks go from completely empty to wall-to-wall people is exactly like a Monday morning — a brief moment of peace before everyone converges on you from every possible direction at once.",
+      "accuracy": 0.85,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately captures the fluctuating crowd density and converging crosswalks, though it omits the specific Japanese setting and vehicular traffic.",
+      "style_reason": "Perfectly uses relatable everyday humor (Monday morning) without any technical jargon while clearly describing the video's core action.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t05",
+      "style": "formal",
+      "caption": "An aerial drone moves forward and tilts upward over a forested mountain range with exposed granite outcrops, revealing a distant peaked summit and a hazy cityscape on the horizon.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim about the drone's movement, the terrain, the summit, and the cityscape is directly supported by the description.",
+      "style_reason": "The caption is professional, objective, and strictly factual, perfectly matching the requested formal style.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t05",
+      "style": "sarcastic",
+      "caption": "The drone tilts upward to trade rugged granite peaks and forested slopes for a bigger patch of washed-out sky — because who travels over a mountain range to look at mountains?",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every detail about the drone tilting upward, the granite peaks, forested slopes, and the expanding washed-out sky is directly supported by the description.",
+      "style_reason": "The caption delivers a dry, specific, and effortless sarcastic jab at the camera's choice to pan away from the mountains toward the hazy sky.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t05",
+      "style": "humorous_tech",
+      "caption": "The drone's slow forward sweep is basically a loading bar revealing a distant summit, and like every progress bar it stalls near the end while the hazy cityscape in the background buffers indefinitely.",
+      "accuracy": 0.9,
+      "style_match": 1.0,
+      "accuracy_reason": "Perfectly applies tech humor (loading bars, buffering) to the visual progression of the drone shot.",
+      "style_reason": "",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t05",
+      "style": "humorous_non_tech",
+      "caption": "The forested slopes and granite boulders sit there in complete silence, totally unbothered by the camera sweeping overhead — the same energy I bring to ignoring chores until someone mentions them.",
+      "accuracy": 0.8,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the silent forested slopes, granite boulders, and sweeping camera, but omits the distant cityscape and summit.",
+      "style_reason": "Uses relatable everyday humor about ignoring chores without any technical jargon, while still describing the scene.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t06",
+      "style": "formal",
+      "caption": "A pair of hands with a darker skin tone types rhythmically on a silver laptop keyboard in a low-angle close-up shot, with warm golden light from a nearby window illuminating the scene.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "All details in the caption are directly supported by the video description.",
+      "style_reason": "The caption is professional, objective, and factual without using evaluative or emotional language.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t06",
+      "style": "sarcastic",
+      "caption": "A right hand hovers, then descends onto a silver laptop keyboard — a moment of suspense on par with watching paint dry, now with golden-hour ambiance.",
+      "accuracy": 0.95,
+      "style_match": 0.85,
+      "accuracy_reason": "Accurately describes the right hand hovering and descending on the silver keyboard, and correctly notes the golden-hour lighting.",
+      "style_reason": "Dry and lightly mocking tone fits the sarcastic style well, though 'watching paint dry' is a slightly stock phrase.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t06",
+      "style": "humorous_tech",
+      "caption": "These fingers are typing at a steady rhythm, which means the real bottleneck is somewhere between the keyboard and whatever merge conflict is waiting on the other end.",
+      "accuracy": 0.8,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the steady typing action but omits the setting and lighting details.",
+      "style_reason": "",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t06",
+      "style": "humorous_non_tech",
+      "caption": "Someone typing near a window in golden afternoon light — the kind of peaceful focus that lasts exactly until a family member walks in asking if you've seen their glasses.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the typing, window setting, and golden light, with the joke clearly framed as a hypothetical rather than a literal event in the video.",
+      "style_reason": "Uses relatable, everyday family humor without any technical jargon, perfectly matching the requested style.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t07",
+      "style": "formal",
+      "caption": "A vehicle travels forward through a wet urban street at night while traffic signals shift from red to green and street lamps cast long reflections across the damp asphalt.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "All claims about the vehicle, wet street, traffic signals, and reflections are directly supported by the description.",
+      "style_reason": "The caption is professional, objective, and strictly factual, perfectly matching the formal style.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t07",
+      "style": "sarcastic",
+      "caption": "Spectacular achievement by the traffic lights, managing to cycle from red to green just in time for absolutely nobody to be crossing this empty rain-soaked street.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately notes the traffic light color change, wet street, and lack of people.",
+      "style_reason": "Perfectly captures a dry, lightly mocking tone specific to the video's empty, rainy setting.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t07",
+      "style": "humorous_tech",
+      "caption": "The traffic lights just deployed a red-to-green update and the wet asphalt is rendering every reflection at max resolution like a GPU with nothing better to do at this hour.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately describes the traffic light color change and the wet asphalt reflections without inventing details.",
+      "style_reason": "Perfectly applies tech/programming humor (deploys, rendering, GPU) to the specific visual elements of the video.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t07",
+      "style": "humorous_non_tech",
+      "caption": "Nothing says 'I have nowhere important to be at this hour' quite like admiring the way every street lamp looks twice as long when it's raining.",
+      "accuracy": 0.8,
+      "style_match": 0.9,
+      "accuracy_reason": "Captures the late-night mood and the long reflections of street lamps on the wet road, though the driving aspect is only implied.",
+      "style_reason": "Relatable, everyday humor about late-night wandering and rain reflections with no technical jargon.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t08",
+      "style": "formal",
+      "caption": "Three individuals sit around a wooden table on a rooftop terrace with an urban skyline behind them, drinking beer and conversing as one man gestures while speaking.",
+      "accuracy": 0.95,
+      "style_match": 1.0,
+      "accuracy_reason": "All claims are supported by the description; only minor specificity is lost regarding the second man and the woman's actions.",
+      "style_reason": "Objective, factual, and professional with no evaluative language, humor, or opinion.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t08",
+      "style": "sarcastic",
+      "caption": "Three friends gather on a rooftop with amber beer and a full skyline backdrop, and the man on the left still believes the real performance is his hand gestures.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every detail, from the rooftop setting and amber beer to the skyline and the left man's animated hand gestures, is directly supported by the description.",
+      "style_reason": "The caption delivers a dry, lightly mocking observation about the man's gesturing that perfectly fits the sarcastic style without being mean or formulaic.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t08",
+      "style": "humorous_tech",
+      "caption": "Three friends stuck in a rooftop standup — the guy on the left keeps blocking the thread with hand gestures while the other two wait to merge to beer o'clock.",
+      "accuracy": 0.8,
+      "style_match": 0.95,
+      "accuracy_reason": "Captures the three friends, rooftop setting, left man's gestures, and beers, but omits the urban skyline and specific details of the other two friends.",
+      "style_reason": "Excellent use of tech culture jargon (standup, blocking the thread, merge) applied perfectly to the scene while remaining descriptive.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t08",
+      "style": "humorous_non_tech",
+      "caption": "The guy on the left is gesturing like he's retelling the story for the third time tonight, and honestly the beer isn't even empty yet.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately notes the man on the left gesturing and the presence of unfinished beer, with the rest being relatable inference.",
+      "style_reason": "Funny, relatable everyday humor with no tech jargon, fitting the style perfectly.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t09",
+      "style": "formal",
+      "caption": "Ocean waves repeatedly crest and collapse into white foam across a curving pebble beach, with a steep, vegetation-covered headland rising in the background under hazy daylight.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim about the waves, pebble beach, headland, and hazy daylight is directly supported by the description.",
+      "style_reason": "The caption is professional, objective, and strictly factual, perfectly matching the requested formal style.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t09",
+      "style": "sarcastic",
+      "caption": "The ocean keeps sending wave after wave at a beach made of stones that have survived millennia of exactly this — who could have guessed the pebbles would hold their ground?",
+      "accuracy": 0.9,
+      "style_match": 0.85,
+      "accuracy_reason": "Waves hitting a pebble beach is directly supported; 'millennia' is a fair inference from rounded stones but not explicitly in the description.",
+      "style_reason": "Dry, lightly mocking tone specific to the wave-vs-pebble dynamic; feels effortless without stock sarcasm phrases.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t09",
+      "style": "humorous_tech",
+      "caption": "The ocean's been running the same wave-deploy loop against that pebble beach for centuries — no merge conflict, no rollback, just an infinite CI/CD pipeline with zero user feedback.",
+      "accuracy": 0.85,
+      "style_match": 0.95,
+      "accuracy_reason": "Accurately captures the rhythmic waves on the pebble beach and the solitary, untouched nature, though it omits the headland and vegetation.",
+      "style_reason": "Excellent use of programming and CI/CD jargon to humorously describe the repeating waves and lack of human presence.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t09",
+      "style": "humorous_non_tech",
+      "caption": "That headland has been standing there fully dressed in green vegetation watching waves crash on the same pebble beach all day — easily the most patient thing on the entire coastline.",
+      "accuracy": 0.95,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the green headland, crashing waves, and pebble beach, with only a slight exaggeration on 'all day'.",
+      "style_reason": "Uses relatable, non-technical humor by personifying the headland as a patient, fully-dressed observer.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t10",
+      "style": "formal",
+      "caption": "A man in a red shirt with a backpack waits at a covered railway platform beneath an exposed metal truss roof while passengers board a yellow and purple train across the tracks.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim in the caption is directly supported by the video description, accurately capturing the foreground subject, setting, and background action.",
+      "style_reason": "The caption is professional, objective, and factual, strictly adhering to the formal news agency style without any evaluative language or humor.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t10",
+      "style": "sarcastic",
+      "caption": "Just a quiet little evening at the covered railway station, where the platform floor politely mirrors every overhead light so you can admire the ceiling twice.",
+      "accuracy": 0.8,
+      "style_match": 0.95,
+      "accuracy_reason": "Accurately describes the covered station and reflective floor, but sarcastically calls the 'bustling' scene 'quiet', which contradicts the ground truth.",
+      "style_reason": "Effortlessly dry and specific, using the mirrored floor as a clever, lightly mocking focal point rather than relying on stock sarcasm.",
+      "contradicts_setting_or_subject": true,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t10",
+      "style": "humorous_tech",
+      "caption": "Second train with matching yellow and purple livery just pulled into the left track — clearly the station is running multiple instances of the same container and hoping nobody notices.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Caption accurately describes the second train's arrival, livery, and track position as stated in the description.",
+      "style_reason": "Uses a clever Docker container analogy to humorously explain the identical trains, fitting the tech humor style perfectly.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t10",
+      "style": "humorous_non_tech",
+      "caption": "The man in the red shirt stood by the platform edge, then sat on the bench, which is roughly the same commute arc the rest of us ride every Monday.",
+      "accuracy": 0.7,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the man in the red shirt's actions but omits the trains, station setting, and crowd.",
+      "style_reason": "Relatable everyday humor about Monday commutes with no jargon, fitting the style well.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t11",
+      "style": "formal",
+      "caption": "A person in a striped apron dices zucchini into uniform cubes on a wooden cutting board with a chef's knife, while a dark pan and green lettuce sit nearby in an outdoor kitchen setting.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim is directly supported by the video description, including the striped apron, dicing zucchini, wooden board, chef's knife, nearby pan and lettuce, and outdoor setting.",
+      "style_reason": "The caption is professional, objective, and strictly factual, containing only subjects, actions, and setting without any evaluative language or emotional tone.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t11",
+      "style": "sarcastic",
+      "caption": "Truly masterful knife work here — the zucchini never stood a chance against those perfectly uniform cubes piling up on the cutting board.",
+      "accuracy": 0.95,
+      "style_match": 0.85,
+      "accuracy_reason": "Accurately references the zucchini, uniform cubes, and the growing pile on the cutting board, with only mild subjective exaggeration.",
+      "style_reason": "Hits the dry, lightly mocking tone well with 'masterful knife work,' though 'never stood a chance' leans slightly on stock phrasing.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t11",
+      "style": "humorous_tech",
+      "caption": "The zucchini is being recursively diced into smaller chunks on a wooden cutting board — basically garbage collection, except the pile keeps growing instead of freeing up memory.",
+      "accuracy": 0.9,
+      "style_match": 0.85,
+      "accuracy_reason": "Accurately describes the dicing of zucchini on a wooden board and the growing pile, though it guesses zucchini over cucumber.",
+      "style_reason": "Effectively uses programming concepts like recursion and garbage collection to humorously describe the chopping and growing pile.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t11",
+      "style": "humorous_non_tech",
+      "caption": "The amount of precision going into these zucchini cubes is exactly the kind of effort that disappears the second they hit that pan and nobody notices.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Caption accurately references the zucchini cubes, the precision of the chopping, and the pan in the foreground.",
+      "style_reason": "Relatable everyday cooking humor with no technical jargon, fitting the requested style perfectly.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t12",
+      "style": "formal",
+      "caption": "A shirtless man in blue athletic shorts sprints from left to right across a reddish-brown running track in an outdoor stadium with empty tiered seating visible beyond a metal barrier fence.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every detail in the caption is directly supported by the video description.",
+      "style_reason": "The caption is professional, objective, and factual, perfectly matching the formal style definition.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t12",
+      "style": "sarcastic",
+      "caption": "A solitary runner crosses the track while hundreds of empty seats watch in complete silence — easily the quietest crowd this venue has ever hosted.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "All factual claims (solitary runner, empty tiered seating, quiet mood) are supported by the description; 'hundreds' is a reasonable inference from tiered rows.",
+      "style_reason": "Dry, ironic personification of empty seats as a silent crowd fits the sarcastic brief without being mean or strained.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t12",
+      "style": "humorous_tech",
+      "caption": "A lone process executes a full sprint across the track while the stadium idles at zero concurrent users — basically a production environment on a Sunday morning.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately describes the lone sprinter and the empty stadium without inventing or contradicting details.",
+      "style_reason": "Perfectly applies tech/programming jargon (process, concurrent users, production environment) to the scene in a genuinely funny way.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t12",
+      "style": "humorous_non_tech",
+      "caption": "He booked it across that track faster than I've ever moved for anything short of the ice cream truck, and the empty stadium still didn't notice.",
+      "accuracy": 0.95,
+      "style_match": 1.0,
+      "accuracy_reason": "N/A",
+      "style_reason": "",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t13",
+      "style": "formal",
+      "caption": "A documentary sequence alternates computer-generated globe visualizations labeled with years and satellite imagery of tropical cyclones over the Atlantic basin before concluding with a view of Earth from space.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "All claims about the documentary sequence, globe visualizations, satellite imagery, and concluding space view are directly supported by the description.",
+      "style_reason": "The caption is professional, objective, and factual, strictly adhering to the formal style without evaluative language.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t13",
+      "style": "sarcastic",
+      "caption": "A dark globe covered in curving storm tracks from 1994 to 2011, and every year we act surprised when one shows up at the coast — who could have predicted it?",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the dark globe and storm tracks from 1994 to 2011, with the rest being relevant commentary on the subject.",
+      "style_reason": "Delivers a dry, ironic observation specific to the visual of historical storm tracks without being mean.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t13",
+      "style": "humorous_tech",
+      "caption": "The globe is rendering storm tracks from 1994 to 2011 and the Atlantic basin is clearly running an unpatched legacy system that keeps spawning the same bug every hurricane season.",
+      "accuracy": 0.8,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes the globe rendering storm tracks across different years in the Atlantic basin, though it omits the satellite imagery and NASA branding.",
+      "style_reason": "Successfully applies programming culture (rendering, unpatched legacy system, spawning bugs) to the recurring hurricane tracks in a genuinely funny way.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t13",
+      "style": "humorous_non_tech",
+      "caption": "Hurricane Sandy's satellite photo has a more well-defined eye than I've had on any Monday morning, and it's spinning over the ocean with considerably more purpose.",
+      "accuracy": 0.8,
+      "style_match": 1.0,
+      "accuracy_reason": "Accurately describes the Hurricane Sandy satellite image and the hurricane's eye, but omits the broader documentary context, globes, and NASA ending.",
+      "style_reason": "Perfectly uses relatable everyday humor about Monday mornings without any technical jargon, while still describing the video's content.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t14",
+      "style": "formal",
+      "caption": "A fixed close-up shot shows raindrops striking the surface of a pond, producing overlapping circular ripples while the water reflects overcast sky and overhanging green foliage.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Every claim about the fixed close-up, raindrops, pond, overlapping ripples, and reflections of sky and foliage is directly supported by the description.",
+      "style_reason": "The caption is professional, objective, and factual, containing only subjects, actions, and setting without any evaluative or emotional language.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t14",
+      "style": "sarcastic",
+      "caption": "Raindrops land on a still pond and make some circles — a thoroughly gripping spectacle that, yes, is still more than most of us accomplished today.",
+      "accuracy": 0.95,
+      "style_match": 0.9,
+      "accuracy_reason": "Accurately describes raindrops hitting a still pond and creating circular ripples, matching the video's core action.",
+      "style_reason": "Delivers a dry, ironic tone that lightly mocks the mundane yet meditative spectacle without being mean.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t14",
+      "style": "humorous_tech",
+      "caption": "This pond is rendering ripples in real-time across every raindrop impact, and unlike my React app, the interference patterns actually look intentional.",
+      "accuracy": 0.9,
+      "style_match": 0.9,
+      "accuracy_reason": "Pond, raindrop ripples, and interference patterns are all supported by the description; reflections are omitted but not contradicted.",
+      "style_reason": "Funny programming-culture joke (React app, rendering, intentional interference) clearly tied to the on-screen ripples.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    },
+    {
+      "task_id": "t14",
+      "style": "humorous_non_tech",
+      "caption": "The rain's been drumming out little circles on this pond for the whole clip, which is still more productive than most of my afternoons.",
+      "accuracy": 1.0,
+      "style_match": 1.0,
+      "accuracy_reason": "Caption accurately describes the rain hitting the pond and creating circular ripples throughout the clip.",
+      "style_reason": "Uses relatable, everyday humor about productivity without any technical jargon, while still describing the video.",
+      "contradicts_setting_or_subject": false,
+      "strained_or_formulaic": false
+    }
+  ],
+  "pipeline_seconds": 145.0
+}
